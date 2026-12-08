@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
-! Checksum: aL0XXRJKk/NU0zjeAwuYRw
+! Checksum: rXO+8INx5B2OLkZer3GOgg
 ! Title: EasyList Hebrew
-! Last modified: 8 Dec 2026 21:30 UTC
+! Last modified: 29 Nov 2026 11:38 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/easylist/EasyListHebrew
 ! Licence: https://easylist.to/pages/licence.html
@@ -252,6 +252,7 @@
 !
 ||www.mako.co.il^$~third-party,websocket,domain=www.mako.co.il
 !
+||duns100.co.il/frame/hp$xmlhttprequest,domain=n12.co.il
 ||activetrail.com^$third-party,domain=mako.co.il
 ||adoric-ads.com^$third-party,domain=mako.co.il
 ||adserv.mako.co.il^
@@ -259,7 +260,6 @@
 ||api.conduit.com^$domain=mako.co.il|n12.co.il|tech12.co.il|tvbee.co.il
 ||apps.mako.co.il/minicampaigns/
 ||doubleclick.net^$popup,third-party,domain=mako.co.il
-||duns100.co.il/frame/hp$xmlhttprequest,domain=n12.co.il
 ||img.mako.co.il/2018/*/*/970x90A.jpg|$image
 ||localhost^$domain=mako.co.il|n12.co.il|tech12.co.il|tvbee.co.il
 ||mako.co.il/makotv/loginSocialConfig.json
@@ -455,6 +455,7 @@ atardrushim.com,aurelia-il.com,avoda-mehabait.co.il,briut-chai.com,bumbalu-israe
 @@||themarker.com^$generichide
 @@||weather2day.co.il^$generichide
 !
+@@||keter-harimon.co.il/files/banners/$image,~third-party
 @@/^https?:\/+(www\.)?google\.(com|(com?\.)?[a-zA-Z][a-zA-Z])\.?\/ads\/ga-audiences\?/$image,domain=13news.co.il|13tv.co.il
 @@/^https?:\/+adservice\.google\.(com|(com?\.)?[a-zA-Z][a-zA-Z])\.?\/adsid\/integrator.js\?/$script,domain=13news.co.il|13tv.co.il|hamal.co.il|sheee.co.il|walla.co.il|ynet.co.il
 @@/ads.js?$script,~third-party,domain=13news.co.il|13tv.co.il
