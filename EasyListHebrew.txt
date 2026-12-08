@@ -252,6 +252,7 @@
 !
 ||www.mako.co.il^$~third-party,websocket,domain=www.mako.co.il
 !
+||duns100.co.il/frame/hp$xmlhttprequest,domain=n12.co.il
 ||activetrail.com^$third-party,domain=mako.co.il
 ||adoric-ads.com^$third-party,domain=mako.co.il
 ||adserv.mako.co.il^
@@ -1186,7 +1187,6 @@ n12.co.il##[box-title="חוק ומשפט"]
 n12.co.il##[class^="AdComponent_"]
 n12.co.il##[href="https://www.mako.co.il/news-law_guide"]
 n12.co.il##[href^="/news-law_guide/"]
-n12.co.il##[src^="https://www.duns100.co.il/frame/hp3?"]
 n12.co.il,tech12.co.il##.with-bg.sponsor
 netek.co.il##.cVbTct.fCcWJU.sc-bShfyb.sc-bdnylx
 netex.co.il##.banner.b160x600
