@@ -638,6 +638,8 @@ pitria.com#@#.header-ad
 ynet.co.il#@#.adclass
 ynet.co.il#@#.shareBtn
 !
+motsesim.co.il###cookie-overlay
+!
 !---------------------------------Mobile Ads----------------------------------!
 !
 ||admin.applicaster.com/v12//7047/Channel0_Android_Banners
