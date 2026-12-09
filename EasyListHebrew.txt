@@ -455,6 +455,7 @@ atardrushim.com,aurelia-il.com,avoda-mehabait.co.il,briut-chai.com,bumbalu-israe
 @@||themarker.com^$generichide
 @@||weather2day.co.il^$generichide
 !
+@@/^[a-zA-Z0-9\-]+:\/+([a-zA-Z0-9\-]{1,63}\.)*(imasdk\.googleapis\.com)\.?\/js\/sdkloader\/ima3\.js/$script,3p,domain=13news.co.il|13tv.co.il|bizportal.co.il|c14.co.il|calcalist.co.il|channel14.web-prd.immergo.tv|hamal.co.il|i24news.tv|maariv.co.il|mako.co.il|n12.co.il|now14.co.il|one.co.il|sheee.co.il|sport5.co.il|srugim.co.il|tech12.co.il|tvbee.co.il|walla.co.il|ynet.co.il
 @@/^https?:\/+(www\.)?google\.(com|(com?\.)?[a-zA-Z][a-zA-Z])\.?\/ads\/ga-audiences\?/$image,domain=13news.co.il|13tv.co.il
 @@/^https?:\/+adservice\.google\.(com|(com?\.)?[a-zA-Z][a-zA-Z])\.?\/adsid\/integrator.js\?/$script,domain=13news.co.il|13tv.co.il|hamal.co.il|sheee.co.il|walla.co.il|ynet.co.il
 @@/ads.js?$script,~third-party,domain=13news.co.il|13tv.co.il
