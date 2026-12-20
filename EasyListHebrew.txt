@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
-! Checksum: WkeXJl3DsYwxK4LEe3QM1w
+! Checksum: 2a0UxRwa6NoR9ITul6hG/Q
 ! Title: EasyList Hebrew
-! Last modified: 14 Dec 2026 00:46 UTC
+! Last modified: 20 Dec 2026 16:33 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/easylist/EasyListHebrew
 ! Licence: https://easylist.to/pages/licence.html
