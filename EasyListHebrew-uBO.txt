@@ -243,6 +243,9 @@ rotter.net###notes > .ads
 rotter.net###taboola-below-article-thumbnails
 rotter.net###wrapper > .ads
 !#endif
+!#if !env_mobile
+rotter.net##.wrap > div.ad
+!#endif
 rotter.net###kanitiwidget
 rotter.net##[href="https://bit.ly/3JbFKqV"]
 rotter.net##[href="https://bit.ly/3yQVHRU"]
