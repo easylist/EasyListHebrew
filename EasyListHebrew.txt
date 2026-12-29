@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
-! Checksum: i6m7uq/FjzwgMaxRELRpXA
+! Checksum: q0g1OQJb1cufKCDGNV83yg
 ! Title: EasyList Hebrew
-! Last modified: 29 Dec 2026 22:09 UTC
+! Last modified: 29 Dec 2026 22:11 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/easylist/EasyListHebrew
 ! Licence: https://easylist.to/pages/licence.html
@@ -856,10 +856,6 @@ animals.walla.co.il,astrology.walla.co.il,b.walla.co.il,buzzit.walla.co.il,cars.
 animals.walla.co.il,astrology.walla.co.il,b.walla.co.il,calendar.walla.co.il,cars.walla.co.il,celebs.walla.co.il,e.walla.co.il,elections.walla.co.il,euro.walla.co.il,fashion.walla.co.il,finance.walla.co.il,food.walla.co.il,gaming.walla.co.il,healthy.walla.co.il,home.walla.co.il,judaism.walla.co.il,kids.walla.co.il,mag.walla.co.il,movies.walla.co.il,mundial.walla.co.il,nadlan.walla.co.il,news.walla.co.il,olympics.walla.co.il,sheee.co.il,sports.walla.co.il,tags.walla.co.il,tech.walla.co.il,travel.walla.co.il,tv-guide.walla.co.il,usaelections.walla.co.il,viva.walla.co.il,vod.walla.co.il,weather.walla.co.il,www.walla.co.il##[href^="https://tld.walla.co.il/item/"]
 animals.walla.co.il,astrology.walla.co.il,b.walla.co.il,calendar.walla.co.il,cars.walla.co.il,celebs.walla.co.il,e.walla.co.il,elections.walla.co.il,euro.walla.co.il,fashion.walla.co.il,finance.walla.co.il,food.walla.co.il,gaming.walla.co.il,healthy.walla.co.il,home.walla.co.il,judaism.walla.co.il,kids.walla.co.il,mag.walla.co.il,movies.walla.co.il,mundial.walla.co.il,nadlan.walla.co.il,news.walla.co.il,olympics.walla.co.il,sheee.co.il,sports.walla.co.il,tags.walla.co.il,tech.walla.co.il,travel.walla.co.il,tv-guide.walla.co.il,usaelections.walla.co.il,viva.walla.co.il,vod.walla.co.il,weather.walla.co.il,www.walla.co.il##[href^="https://tmirecycle.walla.co.il/item/"]
 !
-www.walla.co.il##.styles_marketing__6LWh1.styles_smallRowItem__z3O3v > .display-contents-article > [href*="/celebs/"] > .styles_itemContainer___4M_F
-www.walla.co.il##.styles_marketing__6LWh1.styles_smallRowItem__z3O3v > .display-contents-article > [href*="/finance/"] > .styles_itemContainer___4M_F
-www.walla.co.il##.styles_marketing__6LWh1.styles_smallRowItem__z3O3v > .display-contents-article > [href*="/food."] > .styles_itemContainer___4M_F
-www.walla.co.il##.styles_marketing__6LWh1.styles_smallRowItem__z3O3v > .display-contents-article > [href*="/b144."] > .styles_itemContainer___4M_F
 0404.co.il##.min-h-screen.w-full.flex-col.flex.relative > .overflow-hidden.w-full.items-center.justify-center.lg\:flex.hidden
 0404.co.il##.overflow-hidden.px-8\.75.py-2\.5.w-full.items-center.justify-center.flex-col.md\:flex.hidden
 13news.co.il,13tv.co.il##.fQAsyc.CatchupPlayerstyle__LeftColumn-sc-bcwuhy-2
@@ -1466,6 +1462,10 @@ www.rlive.co.il##.w-\[350px\].min-w-\[350px\].lg\:flex.hidden.h-auto
 www.rlive.co.il##div.md\:flex.overflow-hidden.max-h-\[250px\].h-\[250px\].hidden.is-container
 www.shvoong.co.il##.banner-full-width
 www.shvoong.co.il##.banner-sticky-right
+www.walla.co.il##.styles_marketing__6LWh1.styles_smallRowItem__z3O3v > .display-contents-article > [href*="/b144."] > .styles_itemContainer___4M_F
+www.walla.co.il##.styles_marketing__6LWh1.styles_smallRowItem__z3O3v > .display-contents-article > [href*="/celebs/"] > .styles_itemContainer___4M_F
+www.walla.co.il##.styles_marketing__6LWh1.styles_smallRowItem__z3O3v > .display-contents-article > [href*="/finance/"] > .styles_itemContainer___4M_F
+www.walla.co.il##.styles_marketing__6LWh1.styles_smallRowItem__z3O3v > .display-contents-article > [href*="/food."] > .styles_itemContainer___4M_F
 www.walla.co.il##.styles_marketing__8tyXg.styles_smallSideItem__oF1wE
 www.walla.co.il##.styles_marketing__eFi52.styles_bigTaste__pq4fQ
 www.walla.co.il##.styles_marketing__nGjck.styles_smallTaste__em59_
